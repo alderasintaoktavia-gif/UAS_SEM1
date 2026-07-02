@@ -1,0 +1,602 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Banner */
+.banner {
+  background-color: #1428a0;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.banner h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.banner p {
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.banner a {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+/* Navbar */
+nav {
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+  border-top: 1px solid #ccc;
+}
+
+nav .container {
+  padding: 6px 0;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.nav-menu li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu li + li::before {
+  content: "|";
+  color: #999;
+  padding: 0 4px;
+}
+
+.nav-menu a {
+  color: #1428a0;
+  text-decoration: none;
+  font-size: 0.85rem;
+  padding: 2px 4px;
+}
+
+.nav-menu a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Salam / Tanggal */
+.info-bar {
+  text-align: right;
+  font-size: 0.8rem;
+  color: #555;
+  padding: 6px 0;
+}
+
+/* Konten Utama */
+.main-content {
+  padding: 20px 0;
+}
+
+/* Judul Halaman */
+.page-title {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #1428a0;
+}
+
+/* Layout dua kolom */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.col-8 {
+  flex: 0 0 calc(66.66% - 8px);
+}
+
+.col-4 {
+  flex: 0 0 calc(33.33% - 8px);
+}
+
+.col-6 {
+  flex: 0 0 calc(50% - 8px);
+}
+
+.col-3 {
+  flex: 0 0 calc(25% - 6px);
+}
+
+/* Gambar artikel */
+.img-box {
+  width: 130px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Artikel (gambar + teks) */
+.artikel {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.artikel p {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Card Produk */
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 16px;
+  text-align: center;
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: #1428a0;
+}
+
+.card p {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card .harga {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card .badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  background-color: #666;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 14px;
+  text-decoration: none;
+  font-size: 0.82rem;
+  cursor: pointer;
+  border: none;
+  background-color: #1428a0;
+  color: #fff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #1428a0;
+  color: #1428a0;
+}
+
+/* Gallery */
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.gallery-item {
+  text-align: center;
+  font-size: 0.78rem;
+  color: #555;
+}
+
+.gallery-img {
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Seksi */
+section {
+  padding: 20px 0;
+}
+
+section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #1428a0;
+}
+
+/* Fitur tiga kolom */
+.fitur-item {
+  text-align: center;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.fitur-item h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: #1428a0;
+}
+
+.fitur-item p {
+  font-size: 0.82rem;
+  color: #555;
+}
+
+/* Tab Produk */
+.tab-bar {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #1428a0;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.tab-bar button {
+  padding: 7px 16px;
+  border: 1px solid #ccc;
+  border-bottom: none;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.tab-bar button.aktif {
+  background: #1428a0;
+  color: #fff;
+  border-color: #1428a0;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.aktif {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Accordion */
+.accordion-item {
+  border: 1px solid #ccc;
+  margin-bottom: 6px;
+}
+
+.accordion-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  background: #f0f0f0;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.accordion-btn.buka {
+  background: #1428a0;
+  color: #fff;
+}
+
+.accordion-body {
+  display: none;
+  padding: 10px 14px;
+  font-size: 0.82rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.accordion-body.buka {
+  display: block;
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+table thead {
+  background-color: #1428a0;
+  color: #fff;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid #bbb;
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.form-row .form-group {
+  flex: 1;
+  min-width: 140px;
+}
+
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.alert-sukses {
+  display: none;
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  padding: 10px 14px;
+  font-size: 0.875rem;
+  margin-bottom: 12px;
+}
+
+.alert-sukses.tampil {
+  display: block;
+}
+
+.error-msg {
+  color: #c00;
+  font-size: 0.78rem;
+  margin-top: 3px;
+  display: none;
+}
+
+/* Informasi kontak */
+.kontak-info-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 0.875rem;
+}
+
+.kontak-info-item h4 {
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.kontak-info-item p {
+  color: #555;
+  font-size: 0.82rem;
+}
+
+.sosmed-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.sosmed-links a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid #333;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.82rem;
+}
+
+/* Timeline */
+.timeline-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.timeline-year {
+  background: #1428a0;
+  color: #fff;
+  padding: 4px 10px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.timeline-item h4 {
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.timeline-item p {
+  font-size: 0.82rem;
+  color: #555;
+}
+
+/* List */
+.daftar {
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.daftar li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+/* Visi misi box */
+.vm-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 16px;
+}
+
+.vm-box h3 {
+  background: #1428a0;
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  margin: -16px -16px 12px;
+}
+
+.vm-box p,
+.vm-box li {
+  font-size: 0.875rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.vm-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.vm-box ul li {
+  padding: 4px 0;
+  border-bottom: none;
+}
+
+.vm-box ul li::before {
+  content: "→ ";
+  color: #1428a0;
+}
+
+/* Footer */
+footer {
+  background-color: #1428a0;
+  color: #fff;
+  text-align: center;
+  padding: 14px 0;
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+footer p {
+  margin: 2px 0;
+}
+
+/* Banner promosi */
+.banner-promo {
+  background-color: #1c2e7a;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin: 10px 0;
+}
+
+.banner-promo h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.banner-promo p {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+/* Stats angka */
+.stats-box {
+  background: #f0f4ff;
+  border: 1px solid #dde;
+  padding: 14px;
+}
+
+.stats-box h3 {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  color: #1428a0;
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .col-8,
+  .col-4,
+  .col-6,
+  .col-3 {
+    flex: 0 0 100%;
+  }
+
+  .gallery-img {
+    width: 120px;
+    height: 95px;
+  }
+
+  nav .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .banner h1 {
+    font-size: 1.3rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
